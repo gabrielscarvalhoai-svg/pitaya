@@ -61,3 +61,16 @@ More guidelines will be added soon.
 ## 📄 License
 
 MIT
+
+---
+
+## 💡 Philosophy
+
+Pitaya is designed to be simple, accessible, and powerful.
+
+We believe small businesses deserve tools that are:
+- Easy to use
+- Affordable
+- Intelligent
+
+This is not just another CRUD system.
